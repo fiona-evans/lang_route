@@ -1,23 +1,26 @@
 {
   "development": {
-    "username": "llmproxy",
-    "password": "llmproxy",
-    "database": "llmproxy",
+    "username": "langroute",
+    "password": "langroute",
+    "database": "langroute",
     "host": "127.0.0.1",
-    "dialect": "postgres"
+    "dialect": "postgres",
+    "schema": "public"
   },
   "test": {
-    "username": "llmproxy",
-    "password": "llmproxy",
-    "database": "llmproxy_test",
+    "username": "langroute",
+    "password": "langroute",
+    "database": "langroute_test",
     "host": "127.0.0.1",
-    "dialect": "postgres"
+    "dialect": "postgres",
+    "schema": "public"
   },
   "production": {
-    "username": "llmproxy",
-    "password": "llmproxy",
-    "database": "llmproxy_prod",
+    "username": "langroute",
+    "password": "langroute",
+    "database": "langroute_prod",
     "host": "127.0.0.1",
-    "dialect": "postgres"
+    "dialect": "postgres",
+    "schema": "public"
   }
 }
